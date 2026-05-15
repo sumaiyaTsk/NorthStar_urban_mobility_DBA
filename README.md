@@ -1,31 +1,58 @@
-# NorthStar_urban_mobility_and_logistics_analytics
+# NorthStar Urban Mobility Analytics
 
 ## Project Overview
-This project analyses operational inefficiencies within NorthStar Urban Mobility and Logistics company using:
+This project analyses operational inefficiencies within NorthStar Urban Mobility and Logistics using:
 - SQL in R
 - R Analytics
 - Python Data Processing
 - MongoDB Atlas NoSQL Database Design
 
+The project investigates delivery performance, customer dissatisfaction, operational risks, and data integration challenges using a unified analytical workflow.
+
+---
+
 ## Technologies Used
 - R
-- Python
 - SQL
+- Python
 - MongoDB Atlas
 - Google Colab
 
+---
+
+## Notebook Structure
+
+| Notebook | Description |
+|---|---|
+| 01_SQL_in_R.ipynb | SQL queries and operational analysis using R |
+| 02_R_Analytics.ipynb | Statistical analysis and visualisation |
+| 03_Python_Data_Processing.ipynb | Data cleaning, preprocessing, and feature engineering |
+| 04_MongoDB_Atlas_Design.ipynb | MongoDB Atlas NoSQL database implementation |
+| 05_Integrated_Findings.ipynb | Integrated findings and business recommendations |
+
+---
+
 ## Project Structure
-- Notebook 1: SQL in R operational analysis
-- Notebook 2: R statistical analytics
-- Notebook 3: Python preprocessing and feature engineering
-- Notebook 4: MongoDB Atlas NoSQL implementation
-- Notebook 5: Integrated findings and business recommendations
+
+```text
+NorthStar-Urban-Mobility-Analytics/
+│
+├── notebooks/
+├── datasets/
+├── outputs/
+└── report/
+```
+
+---
 
 ## Key Findings
-- High delivery failure zones identified
-- Customer dissatisfaction patterns detected
-- Operational route inefficiencies discovered
-- Fleet maintenance risks identified
-- Flexible NoSQL design implemented for semi-structured operational records
+- Delivery inefficiencies identified
+- Customer complaint trends analysed
+- Operational risk factors detected
+- Fleet maintenance risks evaluated
+- MongoDB NoSQL solution implemented
 
-## Repository Link
+---
+
+## Repository Author
+Sumaiya
