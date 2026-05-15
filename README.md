@@ -19,6 +19,19 @@ The project investigates delivery performance, customer dissatisfaction, operati
 - Google Colab
 
 ---
+## Datasets
+
+The project uses multiple operational datasets provided within the NorthStar case study, including:
+
+- app_events.csv
+- complaints.csv
+- customers.csv
+- deliveries.csv
+- drivers.csv
+- hubs.csv
+- incidents.csv
+- orders.csv
+- vehicles.csv
 
 ## Notebook Structure
 
@@ -55,4 +68,4 @@ NorthStar-Urban-Mobility-Analytics/
 ---
 
 ## Repository Author
-Sumaiya
+Sumaiya Tabassum Munium
